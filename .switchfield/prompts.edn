@@ -1,0 +1,1 @@
+{:prompts {:acd-code-implementer {:path "prompts/acd-code-implementer.md"} :code-reviewer {:path "prompts/code-reviewer.md"} :test-implementer {:path "prompts/test-implementer.md"} :test-reviewer-prompt {:path "prompts/test-reviewer-prompt.md"} :mutation-test-writer {:path "prompts/mutation-test-writer.md"}}}

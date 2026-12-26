@@ -1,0 +1,4 @@
+worktrees/
+*/lock
+*/db/
+*/logs/

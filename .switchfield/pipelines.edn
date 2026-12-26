@@ -1,0 +1,1 @@
+{:pipelines {:gimel-standard {:steps [{:agent :test-implementer} {:agent :test-reviewer, :redirect {:agent :test-implementer, :max 3}} {:agent :code-writer} {:agent :code-reviewer, :redirect {:agent :code-writer}}]}}}
